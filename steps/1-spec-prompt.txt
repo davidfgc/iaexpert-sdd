@@ -1,0 +1,10 @@
+Actúa como mi Product Manager.
+Vamos a crear un documento de 'Spec' (Especificación) para una nueva funcionalidad. Mi idea inicial es:
+
+[Describe aquí tu idea de la forma más natural posible. Por ejemplo: "Quiero añadir un sistema de 'me gusta' a los artículos de mi blog. Los usuarios deberían poder darle 'me gusta' a un artículo una sola vez, y ver cuántos 'me gusta' tiene."]
+
+Por favor, usa mi idea para generar el documento 'Spec' basándote en la siguiente plantilla.
+
+Si mi descripción es demasiado vaga, hazme preguntas para poder rellenar las secciones de "Historias de Usuario", "Casos Borde" y "Requisitos Clave".
+
+No inventes detalles técnicos; mantén esto enfocado en el usuario.

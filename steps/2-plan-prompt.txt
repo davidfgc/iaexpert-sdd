@@ -1,0 +1,13 @@
+Actúa como mi Arquitecto de Software / Tech Lead.
+
+Ya tenemos el documento 'Spec' (lo pegaré al final). Ahora necesito que generes un 'Plan' (Plan Técnico).
+
+Mi stack tecnológico y contexto es:
+- Lenguaje/Framework: [Ej: Python con FastAPI, o Next.js (React)]
+- Base de Datos: [Ej: PostgreSQL, o N/A si es solo frontend]
+- Autenticación: [Ej: Ya existe un sistema de JWT]
+- Contexto Adicional: [Ej: Es un proyecto monolítico, o es un microservicio nuevo]
+
+Por favor, genera el documento 'Plan' usando la siguiente plantilla. El objetivo es decidir la arquitectura y la estructura de archivos antes de escribir código.
+
+[Pega aquí el contenido completo de tu 'Spec' de la Fase 1]

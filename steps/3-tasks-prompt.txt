@@ -1,0 +1,9 @@
+Actúa como mi Tech Lead.
+
+Tenemos el 'Spec' y el 'Plan' (están en el historial de chat). Ahora, por favor, genera la lista de 'Tasks' (Tareas) para implementar esta funcionalidad.
+
+Reglas Importantes:
+1. Desglosa el trabajo en tareas pequeñas y accionables.
+2. Agrupa las tareas por la "Historia de Usuario" del 'Spec' a la que pertenecen.
+3. Si hay tareas de configuración (ej: BBDD) que no pertenecen a ninguna historia pero son necesarias, ponlas en un grupo de "Setup".
+4. Incluye las rutas de archivo del 'Plan' en las tareas (ej: "Crear LikeButton.tsx en...").
